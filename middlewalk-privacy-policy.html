@@ -93,7 +93,7 @@
 <body>
 <main>
   <h1>Privacy Policy for MiddleWalk</h1>
-  <p class="effective-date"><strong>Effective date:</strong> August 30, 2026</p>
+  <p class="effective-date"><strong>Effective date:</strong> October 31, 2026</p>
 
   <p>
     MiddleWalk ("the app", "we", "us") is a Wear OS app that tracks the
@@ -109,7 +109,7 @@
   <ul>
     <li>The app reads your daily step count and distance from <strong>Android Health Services</strong> (<code>android.permission.health.READ_DISTANCE</code>) and the device's step counter sensor (<code>android.permission.ACTIVITY_RECOGNITION</code>).</li>
     <li>This data is used only to calculate the distance shown as "today" and "total" in the app, and to work out your position on the Bag End–Mordor route.</li>
-    <li>Step counter and distance data are stored <strong>only on your watch</strong>, in a local database. We do not collect, transmit, or have access to this data.</li>
+    <li>Step counter and distance data are stored <strong>only on your watch</strong>, in a local database. We do not collect, transmit, or have access to this data, apart from what is described under "Waypoint images" and, only if you turn it on, "Crash reports" below.</li>
     <li>This data is never sold, shared with advertisers, or used for any purpose other than running the app's core feature.</li>
   </ul>
 
@@ -133,13 +133,23 @@
     <li>If the app is not used for 30 consecutive days, the data associated with your installation identifier and username on our server is automatically deleted.</li>
   </ul>
 
+  <h3>Crash reports (optional, off by default)</h3>
+  <ul>
+    <li>Under Settings &gt; Crash reports you can choose to send crash reports. It is <strong>off until you turn it on</strong>, and you can turn it off again at any time.</li>
+    <li>When it is on, if the app crashes or hits an unexpected error, a report is sent to <strong>Google Firebase Crashlytics</strong>. It contains the error and its stack trace, the app's recent warning and error log messages, your watch model, Android version, and the app version, and a Firebase installation identifier that Google generates for the app.</li>
+    <li>Those log messages and error messages can include your current walking distance on the route and names of waypoints and trails. They do not include your name or contact information.</li>
+    <li>We use the reports only to find and fix bugs. Google processes them on our behalf under its Firebase terms and keeps them for a limited time.</li>
+    <li>Turning the setting off stops collection and discards reports that have not been sent yet. Reports already sent are deleted by Google after its retention period; to ask for earlier deletion, contact us (see below).</li>
+  </ul>
+
   <h2>Data we do not collect</h2>
   <p>MiddleWalk does not:</p>
   <ul>
     <li>Require you to create an account or sign in</li>
     <li>Collect your name, email address, or other contact information</li>
     <li>Access your location (GPS)</li>
-    <li>Include advertising, analytics, or crash-reporting SDKs</li>
+    <li>Include advertising or analytics SDKs</li>
+    <li>Send crash reports unless you turn that on in Settings</li>
     <li>Share or sell your data to third parties for advertising or marketing</li>
   </ul>
 
@@ -159,9 +169,10 @@
 
   <h2>Data storage and retention</h2>
   <ul>
-    <li>Step, distance, and reset/undo history are stored only in a local database on your watch and are never transmitted anywhere.</li>
+    <li>Step, distance, and reset/undo history are stored only in a local database on your watch and are never transmitted anywhere (other than the current distance sent to the waypoint-image service, and anything inside a crash report if you have turned that on).</li>
     <li>Your username and installation identifier are stored locally in your watch's app preferences.</li>
     <li>Cached waypoint images are stored locally on your watch.</li>
+    <li>Your crash-report choice is stored locally in your watch's app preferences.</li>
     <li>Uninstalling the app, or clearing its data, removes all of the above from your device.</li>
     <li>On our server, data tied to your installation identifier and username is automatically deleted after 30 days of app inactivity.</li>
   </ul>
