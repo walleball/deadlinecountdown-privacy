@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Privacy Policy for MiddleWalk for Phones</title>
+      <style>
+         :root {
+            --bg: #ffffff;
+            --text: #1a1d21;
+            --muted: #5b6470;
+            --border: #e2e5e9;
+            --accent: #1e6fd9;
+            --table-head: #f4f6f8;
+         }
+         @media (prefers-color-scheme: dark) {
+            :root {
+               --bg: #0f1216;
+               --text: #eceff2;
+               --muted: #9aa4af;
+               --border: #2a2f36;
+               --accent: #5fa8ff;
+               --table-head: #1a1e24;
+            }
+         }
+         * {
+            box-sizing: border-box;
+         }
+         body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+         }
+         main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+         }
+         h1 {
+            font-size: 32px;
+            margin: 0 0 4px;
+         }
+         h2 {
+            font-size: 22px;
+            margin-top: 40px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+         }
+         h3 {
+            font-size: 17px;
+            margin-top: 28px;
+         }
+         .effective-date {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 32px;
+         }
+         ul {
+            padding-left: 22px;
+         }
+         li {
+            margin: 8px 0;
+         }
+         p {
+            margin: 12px 0;
+         }
+         a {
+            color: var(--accent);
+         }
+         code {
+            background: var(--table-head);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-size: 0.92em;
+         }
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 15px;
+         }
+         th,
+         td {
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+         }
+         th {
+            background: var(--table-head);
+         }
+      </style>
+   </head>
+   <body>
+      <main>
+         <h1>Privacy Policy for MiddleWalk for Phones</h1>
+         <p class="effective-date"><strong>Effective date:</strong> December 12, 2026</p>
+
+         <p>
+            MiddleWalk for Phones ("the app", "we", "us") is an Android app that tracks the distance you walk and shows
+            your progress along the road from Bag End to Mordor and back, illustrated with screenshots from the Minecraft
+            Middle-earth (MCME) server. This policy explains what data the app collects, how it is used, and your choices.
+         </p>
+
+         <h2>Data we collect</h2>
+
+         <h3>Steps and distance (Health Connect)</h3>
+         <ul>
+            <li>
+               The app reads your daily step count and distance from <strong>Health Connect</strong>
+               (<code>android.permission.health.READ_STEPS</code> and
+               <code>android.permission.health.READ_DISTANCE</code>), after you give it access. Steps are required;
+               distance is optional. Without a distance, the app estimates it from your steps with a standard step
+               length, and says so ("est.") wherever it shows it.
+            </li>
+            <li>The app only reads. It never writes anything to Health Connect, and it reads only while it is open.</li>
+            <li>
+               This data is used only to work out the distance shown as "today" and "total" in the app, and your position
+               on the route. It is stored <strong>only on your phone</strong>, in a local database. We do not collect,
+               transmit or have access to it, apart from your position on the route, as described under "Trail position
+               and waypoint images" below.
+            </li>
+            <li>It is never sold, shared with advertisers, or used for any other purpose.</li>
+         </ul>
+
+         <h3>Optional name</h3>
+         <ul>
+            <li>
+               You can set a name in Settings. It is optional, and not tied to any real-world identity, account or contact
+               information. If you set one, it is sent to our trail service (see below) and is shown to other walkers next
+               to your position on the leaderboard.
+            </li>
+         </ul>
+
+         <h3>Anonymous installation identifier</h3>
+         <ul>
+            <li>
+               The app generates a random identifier (a UUID) the first time it runs and stores it on your phone. It is
+               not derived from your phone's hardware, advertising ID or any personal information, and it cannot be used
+               to identify you.
+            </li>
+            <li>
+               It is sent to our trail service so your position can be kept apart from other walkers'. It is not used for
+               tracking, profiling or advertising.
+            </li>
+         </ul>
+
+         <h3>Trail position and waypoint images (network requests)</h3>
+         <ul>
+            <li>
+               To show where you are on the route and who else is on it, the app sends your current walking distance, the
+               name of the trail you are on, the installation identifier and (if set) your name to our trail service over
+               an encrypted (HTTPS) connection.
+            </li>
+            <li>
+               The service uses the distance to choose the matching waypoint and returns its screenshot and the other
+               walkers' positions. Images are stored on your phone so they do not have to be downloaded again.
+            </li>
+            <li>
+               As with any web request, our server infrastructure may keep standard request logs (such as IP address and
+               time) for operation and security. We do not use them for anything else and do not sell or share them.
+            </li>
+            <li>
+               If the app is not used for 30 days, what is tied to your installation identifier and name on our server is
+               automatically deleted.
+            </li>
+         </ul>
+
+         <h2>Data we do not collect</h2>
+         <p>MiddleWalk for Phones does not:</p>
+         <ul>
+            <li>Require you to create an account or sign in</li>
+            <li>Collect your email address, phone number or other contact information</li>
+            <li>Access your location (GPS)</li>
+            <li>Include advertising or analytics SDKs</li>
+            <li>Send crash reports</li>
+            <li>Share or sell your data to third parties for advertising or marketing</li>
+         </ul>
+
+         <h2>Permissions used and why</h2>
+         <table>
+            <thead>
+               <tr>
+                  <th>Permission</th>
+                  <th>Purpose</th>
+               </tr>
+            </thead>
+            <tbody>
+               <tr>
+                  <td><code>health.READ_STEPS</code></td>
+                  <td>Read your daily steps from Health Connect</td>
+               </tr>
+               <tr>
+                  <td><code>health.READ_DISTANCE</code></td>
+                  <td>Read your daily distance from Health Connect, when it has one</td>
+               </tr>
+               <tr>
+                  <td><code>INTERNET</code></td>
+                  <td>Reach the trail service for waypoints, images and standings</td>
+               </tr>
+            </tbody>
+         </table>
+
+         <h2>Data storage and retention</h2>
+         <ul>
+            <li>
+               Steps, distance, and reset and undo history are stored only in a local database on your phone and are never
+               sent anywhere (apart from the distance sent to the trail service).
+            </li>
+            <li>
+               Your name, distance unit and installation identifier are stored in the app's preferences on your phone. The
+               app does not back up its data, so a restored backup never brings an installation identifier to another
+               phone.
+            </li>
+            <li>Uninstalling the app, or clearing its data, removes all of the above from your phone.</li>
+            <li>On our server, data tied to your installation identifier and name is deleted after 30 days of inactivity.</li>
+         </ul>
+
+         <h2>Children's privacy</h2>
+         <p>
+            MiddleWalk for Phones is not directed at children under 13, and we do not knowingly collect personal
+            information from children.
+         </p>
+
+         <h2>Changes to this policy</h2>
+         <p>
+            We may update this policy from time to time. Changes will be posted at this same URL with a revised effective
+            date.
+         </p>
+
+         <h2>Contact us</h2>
+         <p>
+            If you have questions about this privacy policy, contact us at
+            <a href="mailto:textklockan@gmail.com">textklockan@gmail.com</a>.
+         </p>
+      </main>
+   </body>
+</html>
